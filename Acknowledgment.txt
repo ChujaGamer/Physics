@@ -1,0 +1,5 @@
+# Acknowledgment
+# I would like to express my sincere gratitude to everyone who has supported and guided me in completing this Physics investigatory Project on "Study / Build a simple pattern-recognition model". First and foremost, I am deeply thankful to my Physics teacher, Mr. DP Varman for his valuable guidance, constant encouragement and support throughout this project. His explanations and suggestions helped me understand the topic and complete the investigation successfully.
+# I would also like to thank our respected Principal and Aditya Birla Public School for providing me with the necessary facilities and opportunity to undertake this project.
+# I am grateful to my parents and friends for their encouragement and assistance whenever required. 
+# Lastly, I would like to thank everyone who directly or indirectly contributed to the successful completion of this project.
